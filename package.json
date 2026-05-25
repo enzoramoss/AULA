@@ -1,0 +1,24 @@
+{
+  "name": "aula",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/enzoramoss/AULA.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/enzoramoss/AULA/issues"
+  },
+  "homepage": "https://github.com/enzoramoss/AULA#readme",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
